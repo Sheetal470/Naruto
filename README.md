@@ -12,3 +12,6 @@ Simple hand tracking with Naruto/Sasuke powers.
 
 ### Note:
 - Had to remove the glow to make it compatible for all devices.
+### IMPORTANT
+- Naruto and sauske mp4 are to be added in a folder and to be named as assests
+- should be done in the same folder
